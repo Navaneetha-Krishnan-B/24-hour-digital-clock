@@ -105,7 +105,7 @@ Programmed on the Arty A7-100T over JTAG (`3 MHz`). Advancing at **1 sample per 
 
 - **Midnight Rollover:** Simultaneous `23:59:59` → `00:00:00` wraparound at sample `512`.
 
-![Live ILA Midnight Rollover](screenshots/Midnight%20Rollover.png)
+![Live ILA Midnight Rollover](screenshots/Midnight%20Rollove.png)
 
 ## Author
 
